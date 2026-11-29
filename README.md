@@ -1,8 +1,8 @@
 Gizlilik Politikası - Yoklama Defterim
 
-Son Güncelleme Tarihi: 31 Ağustos 2026
+Son Güncelleme Tarihi: 29 Kasım 2026
 
-Yunus ("Geliştirici"), Yoklama Defterim uygulamasını ("Uygulama") ücretsiz bir hizmet olarak sunmaktadır. Bu HİZMET, Geliştirici tarafından olduğu gibi sağlanmaktadır ve bu şekilde kullanılması amaçlanmıştır.
+Yunusemre Ç ("Geliştirici"), Yoklama Defterim uygulamasını ("Uygulama") ücretsiz bir hizmet olarak sunmaktadır. Bu HİZMET, Geliştirici tarafından olduğu gibi sağlanmaktadır ve bu şekilde kullanılması amaçlanmıştır.
 
 Bu sayfa, Uygulamamızı kullanmayı seçen kişileri, Kişisel Bilgilerin toplanması, kullanılması ve ifşa edilmesiyle ilgili politikalarımız hakkında bilgilendirmek için kullanılmaktadır.
 
@@ -17,7 +17,10 @@ Daha iyi bir deneyim sunabilmek için Uygulamamız, verilerinizi iki farklı şe
 
 Toplanan hiçbir veri, pazarlama veya reklam amacıyla üçüncü şahıslara veya kurumlara kesinlikle satılmaz veya paylaşılmaz.
 
-2. Veri Silme Hakkı ve Kontrol (Önemli)
+2. Yurt Dışına Veri Aktarımı
+Bulut yedekleme, kimlik doğrulama, geri bildirim kayıtları ve hata takibi (Crashlytics) hizmetleri Google Firebase altyapısı üzerinden sağlandığından, bulut özelliklerini kullandığınızda verileriniz yurt dışında bulunan Google sunucularında işlenebilir ve saklanabilir. Uygulama içi yerel bildirimler ise tamamen cihazınızda çalışır.
+
+3. Veri Silme Hakkı ve Kontrol 
 Kullanıcılarımız, verileri üzerinde tam ve mutlak kontrole sahiptir. Uygulama içerisindeki "Ayarlar > Hesap ve Veri Yönetimi" menüsüne giderek "Hesabı ve Verileri Sil" butonuna dokunduğunuzda:
 
     Yerel cihazınızdaki tüm kayıtlar,
@@ -26,14 +29,17 @@ Kullanıcılarımız, verileri üzerinde tam ve mutlak kontrole sahiptir. Uygula
 
     Ve Firebase Authentication üzerindeki kullanıcı hesabınız anında ve kalıcı olarak silinir. Bu işlem geri alınamaz.
 
-3. Veri Güvenliği
+4. Sorumluluk Reddi
+Yoklama Defterim yalnızca kişisel takip ve bilgilendirme amaçlıdır. Devamsızlık durumlarında resmi okul/üniversite kayıtları esastır; bildirim gecikmeleri, cihaz kaynaklı sorunlar, veri kaybı veya hesaplama farklarından doğabilecek devamsızlık ya da ders tekrarı durumlarından Geliştirici sorumlu tutulamaz.
+
+5. Veri Güvenliği
 Bize sağladığınız kişisel bilgilerin güvenliğine büyük önem veriyoruz. Firebase altyapısı ve şifrelenmiş kimlik doğrulama yöntemleri ile verileriniz endüstri standartlarında bir koruma altındadır. Ancak, internet üzerinden yapılan hiçbir veri aktarımının %100 güvenli veya hatasız olmadığını lütfen unutmayın.
 
-4. Çocukların Gizliliği
+6. Çocukların Gizliliği
 Bu Uygulama, 13 yaşın altındaki kişilere yönelik değildir. 13 yaşın altındaki çocuklardan bilerek kişisel olarak tanımlanabilir bilgiler toplamıyoruz.
 
-5. Gizlilik Politikasındaki Değişiklikler
+7. Gizlilik Politikasındaki Değişiklikler
 Gizlilik Politikamızı zaman zaman güncelleyebiliriz. Herhangi bir değişiklik durumunda, yeni Gizlilik Politikasını bu sayfada yayınlayarak sizi bilgilendireceğiz. Bu nedenle, bu sayfayı periyodik olarak gözden geçirmeniz önerilir.
 
-6. İletişim
-Gizlilik politikamız veya verilerinizin kullanımı hakkında herhangi bir sorunuz veya öneriniz varsa, Uygulama içerisindeki "Geri Bildirim Gönder" bölümünden bizimle iletişime geçebilirsiniz.
+8. İletişim
+Gizlilik politikamız veya verilerinizin kullanımı hakkında herhangi bir sorunuz veya öneriniz varsa, Uygulama içerisindeki "Geri Bildirim Gönder" (Yunusemrecomden2006@gmail.com) bölümünden bizimle iletişime geçebilirsiniz.
